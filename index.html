@@ -572,6 +572,21 @@ body.modal-open{overflow:hidden}
   .hdr-actions .btn .label{display:none}
   .hdr-actions .btn{padding:9px 11px}
 }
+
+
+
+
+/* ---------- 서비스 지역·업종 안내 (메인) ---------- */
+.adir{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.adir-col{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 20px}
+.adir-col h3{font-size:14px;letter-spacing:-.02em;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.adir-col ul{margin-top:12px;display:grid;gap:3px}
+.adir-col a{display:flex;flex-direction:column;gap:2px;padding:8px 8px;border-radius:5px;transition:background .15s ease}
+.adir-col a:hover{background:var(--sky)}
+.adir-col a span{font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.4}
+.adir-col a em{font-style:normal;font-size:11px;color:#8fa0b2;letter-spacing:.02em}
+@media (max-width:1080px){.adir{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.adir{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 <body>
@@ -605,6 +620,7 @@ body.modal-open{overflow:hidden}
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#strength">강점</a>
       <a href="#services">서비스</a>
+      <a href="#area">지역 안내</a>
       <a href="#gallery">현장사진</a>
       <a href="#price">가격 안내</a>
       <a href="#process">진행 절차</a>
@@ -616,6 +632,7 @@ body.modal-open{overflow:hidden}
       <nav aria-label="모바일 메뉴">
         <a href="#strength">강점</a>
         <a href="#services">서비스</a>
+        <a href="#area">지역 안내</a>
         <a href="#gallery">현장사진</a>
         <a href="#price">가격 안내</a>
         <a href="#process">진행 절차</a>
@@ -1182,6 +1199,54 @@ body.modal-open{overflow:hidden}
     </div>
   </section>
 
+  <!-- AREA DIRECTORY -->
+  <section class="sec sec-alt" id="area" aria-labelledby="areaTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-kicker"><span class="no">09</span> / AREA &amp; INDUSTRY</p>
+        <h2 id="areaTitle">서비스 지역·업종 안내</h2>
+        <p class="desc">같은 청소라도 동네와 업종에 따라 문제가 되는 지점이 다릅니다. 지역·업종별로 관리 범위와 체크리스트를 따로 정리했습니다. 해당하는 페이지에서 현장 포인트와 FAQ를 먼저 확인하세요.</p>
+      </div>
+      <div class="adir reveal">
+        <div class="adir-col">
+          <h3>판교·분당 사무실</h3>
+          <ul>
+            <li><a href="area/pangyo-office/"><span>판교 테크노밸리 오피스</span><em>분당·판교</em></a></li>
+            <li><a href="area/jeongja-office/"><span>정자동 오피스</span><em>분당·판교</em></a></li>
+            <li><a href="area/seohyun-office/"><span>서현·수내 사무실·학원</span><em>분당·판교</em></a></li>
+            <li><a href="area/unjung-office/"><span>운중동·백현동 사옥·카페</span><em>분당·판교</em></a></li>
+            <li><a href="area/pangyo-coworking/"><span>공유오피스·코워킹</span><em>업종·서비스</em></a></li>
+          </ul>
+        </div>
+        <div class="adir-col">
+          <h3>성남 그 외 지역</h3>
+          <ul>
+            <li><a href="area/yatap-clinic/"><span>야탑·이매 상가·병원</span><em>분당·판교</em></a></li>
+            <li><a href="area/sujeong-office/"><span>수정구 위례·창곡 오피스</span><em>성남·용인·서울</em></a></li>
+            <li><a href="area/jungwon-factory/"><span>중원구 공장 사무동</span><em>성남·용인·서울</em></a></li>
+          </ul>
+        </div>
+        <div class="adir-col">
+          <h3>용인·서울</h3>
+          <ul>
+            <li><a href="area/suji-office/"><span>용인 수지 사무실·학원</span><em>성남·용인·서울</em></a></li>
+            <li><a href="area/gangnam-office/"><span>강남·서초 오피스</span><em>성남·용인·서울</em></a></li>
+          </ul>
+        </div>
+        <div class="adir-col">
+          <h3>업종·특수 서비스</h3>
+          <ul>
+            <li><a href="area/bundang-floor-wax/"><span>바닥 기계세척·왁스</span><em>성남·용인·서울</em></a></li>
+            <li><a href="area/bundang-glass/"><span>유리창·유리문 청소</span><em>성남·용인·서울</em></a></li>
+            <li><a href="area/bundang-hospital/"><span>병원·의원·치과</span><em>업종·서비스</em></a></li>
+            <li><a href="area/bundang-movein/"><span>준공·입주청소</span><em>업종·서비스</em></a></li>
+            <li><a href="area/bundang-building/"><span>빌딩 공용부·로비</span><em>업종·서비스</em></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FINAL CTA -->
   <section class="final">
     <div class="wrap final-inner">
@@ -1223,6 +1288,7 @@ body.modal-open{overflow:hidden}
         <ul>
           <li><a href="#services">6가지 청소 서비스</a></li>
           <li><a href="#price">가격 안내</a></li>
+          <li><a href="#area">서비스 지역·업종 안내</a></li>
           <li><a href="#process">진행 절차 · 체크리스트</a></li>
           <li><a href="#quote">무료 방문 견적 신청</a></li>
         </ul>

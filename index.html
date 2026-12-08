@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="맑음플러스 | 사무실·병원·상가 정기청소">
-<meta property="og:description" content="대표가 직접 관리하는 청소. 현대해상 15억 배상책임보험 · 무료 방문 견적 · 2만 원 상당 세정제 증정.">
+<meta property="og:description" content="대표가 직접 관리하는 청소. 현대해상 15억 배상책임보험 · 무료 방문 견적 · 첫 달 20% 할인.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://kimbob0109-bit.github.io/malgemplus/og-image.png" />
 <meta property="og:image:width" content="1200" />
@@ -304,32 +304,6 @@ table.price td.amt{font-weight:800;color:var(--blue-dark);white-space:nowrap}
   border-left:1.6px solid var(--blue);border-bottom:1.6px solid var(--blue);transform:rotate(-45deg);
 }
 
-/* event */
-.event{
-  position:relative;overflow:hidden;border-radius:10px;
-  background:linear-gradient(118deg,#0a2342 0%,#123a6b 58%,#1b4f95 100%);
-  padding:46px 48px;display:grid;grid-template-columns:1.3fr .7fr;gap:34px;align-items:center;
-  color:#fff;
-}
-.event::after{
-  content:"";position:absolute;right:-90px;bottom:-140px;width:360px;height:360px;border-radius:50%;
-  background:radial-gradient(circle,rgba(70,140,255,.32),transparent 66%);pointer-events:none;
-}
-.event .badge{
-  display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;color:#cfe0ff;
-  border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:5px 10px;
-}
-.event h2{margin-top:16px;font-size:clamp(22px,2.6vw,30px);color:#fff;line-height:1.38}
-.event p{margin-top:12px;font-size:14.5px;color:#c8d6e8;line-height:1.78}
-.event-side{
-  position:relative;z-index:1;background:rgba(255,255,255,.07);
-  border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:22px;
-}
-.event-side b{font-size:14px;color:#fff}
-.event-side ul{margin-top:12px;display:grid;gap:8px;font-size:13px;color:#d5e1ef}
-.event-side li{position:relative;padding-left:14px;line-height:1.6}
-.event-side li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:#5b9bff}
-
 /* quote */
 .quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:start}
 .quote-left h2{font-size:clamp(24px,2.8vw,32px)}
@@ -523,7 +497,6 @@ body.modal-open{overflow:hidden}
   .svc-grid{grid-template-columns:repeat(2,1fr)}
   .gal{grid-template-columns:repeat(2,1fr)}
   .quote-grid{grid-template-columns:1fr;gap:34px}
-  .event{grid-template-columns:1fr;padding:38px 36px}
   .ft-top{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:repeat(2,1fr)}
 }
@@ -579,8 +552,6 @@ body.modal-open{overflow:hidden}
   .gal figcaption{font-size:12.5px}
   .gal figcaption span{font-size:11px}
   .gal-note{text-align:left}
-  .event{padding:28px 22px}
-  .event-side{padding:18px}
   form.quote{padding:22px 18px}
   .f-row{grid-template-columns:1fr}
   .f-actions .row2{grid-template-columns:1fr}
@@ -1050,28 +1021,6 @@ body.modal-open{overflow:hidden}
     </div>
   </section>
 
-  <!-- EVENT -->
-  <section class="sec" id="event" style="padding-top:0">
-    <div class="wrap">
-      <div class="event reveal">
-        <div>
-          <span class="badge">방문 견적 이벤트</span>
-          <h2>방문 견적만 받아도<br>2만 원 상당 세정제를 드립니다</h2>
-          <p>무료 방문 견적을 진행하시면 고급 다목적 세정제를 100% 증정합니다. 계약 여부와 관계없이 드리며, 견적서와 청소 범위표도 함께 받아보실 수 있습니다.</p>
-        </div>
-        <div class="event-side">
-          <b>증정 안내</b>
-          <ul>
-            <li>대상: 무료 방문 견적 진행 고객</li>
-            <li>품목: 고급 다목적 세정제 1개 (2만 원 상당)</li>
-            <li>현장 방문 시 바로 증정</li>
-            <li>계약하지 않아도 증정품은 그대로</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- QUOTE -->
   <section class="sec sec-alt" id="quote">
     <div class="wrap">
@@ -1104,7 +1053,6 @@ body.modal-open{overflow:hidden}
             <ul>
               <li>현장 실측 기반 청소 범위표</li>
               <li>주기별 서면 견적서</li>
-              <li>2만 원 상당 다목적 세정제</li>
             </ul>
           </div>
           <p class="region"><b>출동 권역</b> 분당 · 판교 · 성남 수정·중원 · 용인 수지 · 서울 강남·서초<br>그 외 지역은 평수와 주기에 따라 협의 가능합니다.</p>
@@ -1208,7 +1156,7 @@ body.modal-open{overflow:hidden}
       <div class="faq">
         <details class="qa reveal" open>
           <summary>방문 견적 비용이 있나요?</summary>
-          <div class="a">없습니다. 방문 실측과 범위표 작성, 견적서 제공까지 모두 무료입니다. 견적을 받고 계약하지 않으셔도 비용이 발생하지 않으며, 2만 원 상당 세정제도 그대로 드립니다.</div>
+          <div class="a">없습니다. 방문 실측과 범위표 작성, 견적서 제공까지 모두 무료입니다. 견적을 받고 계약하지 않으셔도 비용이 발생하지 않습니다.</div>
         </details>
         <details class="qa reveal">
           <summary>하청이나 일용직이 오는 건가요?</summary>
@@ -1239,7 +1187,7 @@ body.modal-open{overflow:hidden}
     <div class="wrap final-inner">
       <div>
         <h2>지금 우리 사무실 상태,<br>한 번 확인해 보시겠어요?</h2>
-        <p>방문 견적은 무료이고, 2만 원 상당 세정제도 함께 드립니다. 통화 한 번이면 충분합니다.</p>
+        <p>방문 견적은 무료입니다. 통화 한 번이면 충분합니다.</p>
       </div>
       <div class="final-actions">
         <a class="btn btn-blue btn-lg" href="tel:010-3015-6404">010-3015-6404 전화하기</a>

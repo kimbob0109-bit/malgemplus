@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kimbob0109-bit.github.io/malgemplus/sitemap.xml
+Sitemap: https://clean-plus.co.kr/sitemap.xml

@@ -306,7 +306,7 @@ details.faq .a b{color:var(--ink)}
 .fb1{background:var(--blue);color:#fff}
 .fb2{border:1.5px solid var(--navy);color:var(--navy);background:#fff}
 @media(min-width:881px){
-  .fbar{background:none;border-top:0;box-shadow:none;backdrop-filter:none;padding:0 0 calc(20px + env(safe-area-inset-bottom,0px))}
+  .fbar{left:auto;right:22px;background:none;border-top:0;box-shadow:none;backdrop-filter:none;padding:0 0 calc(22px + env(safe-area-inset-bottom,0px));justify-content:flex-end}
   .fbar a{flex:0 0 auto;max-width:none;border-radius:999px;padding:14px 26px;min-height:54px;font-size:15.5px;box-shadow:0 12px 30px rgba(10,35,66,.22)}
 }
 
@@ -601,6 +601,15 @@ body.modal-open{overflow:hidden}
             <summary>견적에 포함되지 않는 항목이 있나요?</summary>
             <div class="a">의료폐기물 처리, 의료기기·수술실·멸균실, 방역 약제·해충방제는 기본 범위에 포함되지 않습니다. 필요한 경우 별도 견적으로 정리해 드리며, 포함·제외 항목은 범위표에 명확히 표시합니다.</div>
           </details>
+          <div class="get-box" style="margin-top:22px">
+            <b>방문 견적에서 받아보시는 것</b>
+            <ul>
+              <li>현장 실측 기반 청소 범위표 (포함·제외 항목 표기)</li>
+              <li>주기별 서면 견적서</li>
+              <li>6개 구역 체크리스트: 바닥 · 집기 · 탕비실 · 화장실 · 창틀 · 분리수거</li>
+            </ul>
+            <p class="get-note">방문 일정은 네이버 예약으로도 잡으실 수 있습니다. <a href="https://m.place.naver.com/place/1054026423/home" target="_blank" rel="noopener" style="color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:2px">네이버 예약 바로가기</a></p>
+          </div>
         </div>
 
         <div>
@@ -669,15 +678,7 @@ body.modal-open{overflow:hidden}
             <p class="form-fine">버튼을 누르면 입력 내용이 문자·메일 작성 화면으로 만들어집니다. 이 페이지에서 서버로 전송·저장되지 않습니다.</p>
           </form>
 
-          <div class="get-box">
-            <b>방문 견적에서 받아보시는 것</b>
-            <ul>
-              <li>현장 실측 기반 청소 범위표 (포함·제외 항목 표기)</li>
-              <li>주기별 서면 견적서</li>
-              <li>6개 구역 체크리스트: 바닥 · 집기 · 탕비실 · 화장실 · 창틀 · 분리수거</li>
-            </ul>
-            <p class="get-note">방문 일정은 네이버 예약으로도 잡으실 수 있습니다. <a href="https://m.place.naver.com/place/1054026423/home" target="_blank" rel="noopener" style="color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:2px">네이버 예약 바로가기</a></p>
-          </div>
+
         </div>
       </div>
     </div>

@@ -26,25 +26,23 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
-<!-- ============================================================
-     META_PIXEL_PLACEHOLDER
-     대표님이 메타 픽셀 ID(숫자)를 주시면 아래 주석을 풀고
-     YOUR_PIXEL_ID 자리에 그 숫자만 넣어 주세요. (두 곳)
-     ID가 없으면 주석 상태 그대로 두면 됩니다. 픽셀 없이도
-     페이지·버튼은 정상 동작하며, 아래 Lead 이벤트 훅은
-     typeof fbq === 'function' 검사로 조용히 넘어갑니다.
-
+<!-- Meta Pixel Code -->
 <script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','YOUR_PIXEL_ID');
-fbq('track','PageView');
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2971308426566291');
+fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none" alt=""
-src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
-============================================================ -->
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2971308426566291&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 <style>
 :root{
   --navy:#0a2342;--navy-2:#12396a;--blue:#1b53d2;--blue-d:#123a9e;
@@ -924,8 +922,8 @@ body.modal-open{overflow:hidden}
 document.documentElement.classList.add('js');
 (function(){
   /* ---------- Meta 픽셀 Lead 이벤트 훅 ----------
-     픽셀 ID가 들어오면 <head>의 META_PIXEL_PLACEHOLDER 주석만 풀면 됩니다.
-     픽셀이 없어도 typeof fbq 검사로 오류 없이 넘어갑니다. */
+     <head>에 메타 픽셀(2971308426566291)이 설치되어 있습니다.
+     픽셀이 없거나 차단되어도 typeof fbq 검사로 오류 없이 넘어갑니다. */
   function trackLead(name){
     try{
       if(typeof fbq === 'function'){
